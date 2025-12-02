@@ -1,0 +1,40 @@
+==============================================
+  RESOLVER ERRO AO ENVIAR PARA GITHUB
+==============================================
+
+PROBLEMA: O GitHub já tem arquivos que não estão no seu computador.
+
+SOLUCAO RAPIDA (Escolha uma):
+
+--------------------------------------------------
+OPCAO 1: MESCLAR (Recomendado)
+--------------------------------------------------
+Mantém tudo: seu código + o que está no GitHub
+
+Execute estes comandos:
+
+git pull origin main --allow-unrelated-histories
+
+(Se aparecer um editor, digite: :wq e pressione Enter)
+
+git add .
+
+git commit -m "Merge: Integrando projeto com GitHub"
+
+git push -u origin main
+
+--------------------------------------------------
+OPCAO 2: SOBRESCREVER (Cuidado!)
+--------------------------------------------------
+Apaga tudo do GitHub e mantém apenas seu código
+
+Execute este comando:
+
+git push -u origin main --force
+
+⚠️ ATENCAO: Isso apaga tudo que está no GitHub!
+
+==============================================
+  RECOMENDACAO: Use a OPCAO 1
+==============================================
+

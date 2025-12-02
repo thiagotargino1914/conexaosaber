@@ -1,0 +1,32 @@
+==============================================
+  SOLUÇÃO FINAL - LIMPAR HISTÓRICO DO GIT
+==============================================
+
+PROBLEMA: GitHub detecta chaves no histórico antigo
+
+SOLUÇÃO: Criar novo repositório sem histórico
+
+==============================================
+COMANDOS PARA EXECUTAR:
+==============================================
+
+cd "C:\Users\Não Dou a Senha\Downloads\Redmax-main\Redmax-main"
+
+rmdir /S /Q .git
+
+git init
+
+git add .
+
+git commit -m "Initial commit: Projeto ConexãoSaber completo"
+
+git branch -M main
+
+git remote add origin https://github.com/thiagotargino1914/ConexaoSaber.git
+
+git push -u origin main --force
+
+==============================================
+  PRONTO! Repositório novo sem histórico!
+==============================================
+
