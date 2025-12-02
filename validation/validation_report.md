@@ -1,4 +1,4 @@
-# Relatório de Validação com Público-Alvo - RedaIA
+# Relatório de Validação com Público-Alvo - ConexãoSaber
 
 ## 1. Informações Gerais
 
@@ -13,7 +13,7 @@
 
 ### 2.1 Objetivo da Apresentação
 
-Apresentar o sistema RedaIA ao público-alvo específico, demonstrar as funcionalidades implementadas e coletar feedback sobre a usabilidade, utilidade e possíveis melhorias.
+Apresentar o sistema ConexãoSaber ao público-alvo específico, demonstrar as funcionalidades implementadas e coletar feedback sobre a usabilidade, utilidade e possíveis melhorias.
 
 ### 2.2 Funcionalidades Apresentadas
 
@@ -35,10 +35,6 @@ Apresentar o sistema RedaIA ao público-alvo específico, demonstrar as funciona
    - Visualização de progresso
    - Métricas de desempenho
    - Histórico de redações
-
-5. **Roadmap de Estudos**
-   - Sugestões personalizadas
-   - Indicação de áreas de melhoria
 
 ### 2.3 Reação do Público-Alvo
 
@@ -187,7 +183,7 @@ A validação com o público-alvo específico foi fundamental para:
 3. Validar a usabilidade da interface
 4. Coletar feedback construtivo para evolução do projeto
 
-O feedback recebido foi extremamente positivo e as sugestões de melhoria foram incorporadas ao projeto, garantindo que o RedaIA seja uma ferramenta útil e eficaz para estudantes que se preparam para o ENEM.
+O feedback recebido foi extremamente positivo e as sugestões de melhoria foram incorporadas ao projeto, garantindo que o ConexãoSaber seja uma ferramenta útil e eficaz para estudantes que se preparam para o ENEM.
 
 **Próximos Passos:**
 1. Implementar ajustes finais baseados no feedback

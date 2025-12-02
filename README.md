@@ -1,12 +1,12 @@
-# RedaIA - Plataforma de Treino de Redação para o ENEM
+# ConexãoSaber - Plataforma de Treino de Redação para o ENEM
 
 ## 1. Título e Descrição do Projeto
 
 ### Nome do Sistema
-**RedaIA** - Plataforma de Treino de Redação para o ENEM
+**ConexãoSaber** - Plataforma de Treino de Redação para o ENEM
 
 ### Breve Descrição do Propósito
-O RedaIA é uma plataforma multiplataforma desenvolvida para auxiliar estudantes na preparação para a redação do ENEM. O sistema oferece correção automática por IA, avaliação por competências, dashboard com métricas de progresso e roadmap personalizado de estudos.
+O ConexãoSaber é uma plataforma multiplataforma desenvolvida para auxiliar estudantes na preparação para a redação do ENEM. O sistema oferece correção automática por IA, avaliação por competências e dashboard com métricas de progresso.
 
 ### Problema Solucionado
 O projeto resolve a dificuldade de estudantes do Ensino Médio em obter correção detalhada e frequente de suas redações, além de acompanhar seu progresso de forma sistemática. Através de correção automática por IA, feedback imediato e acompanhamento de evolução, o sistema democratiza o acesso a ferramentas de preparação para o ENEM, contribuindo para o ODS 11 (Cidades e Comunidades Sustentáveis) através da promoção de educação de qualidade e acessível.
@@ -47,13 +47,6 @@ O projeto resolve a dificuldade de estudantes do Ensino Médio em obter correç�
 
 **Status:** Completo ✅
 
-#### ✅ Roadmap de Estudos
-- **Roadmap personalizado** baseado no desempenho
-- **Sugestões de temas** de redação
-- **Indicação de áreas de melhoria**
-
-**Status:** Completo ✅
-
 #### ✅ Interface e Experiência do Usuário
 - **Design moderno** inspirado no Notion
 - **Modo escuro** completo
@@ -71,7 +64,6 @@ O projeto resolve a dificuldade de estudantes do Ensino Médio em obter correç�
 - Dashboard
 - Editor de Redação
 - Resultado da Correção
-- Roadmap de Estudos
 - Perfil do Usuário
 
 ## 3. Tecnologias Utilizadas
@@ -168,7 +160,7 @@ O RedaIA utiliza uma arquitetura cliente-servidor com separação clara entre fr
 - **JWT** - Sistema de autenticação stateless
 - **Prisma** - ORM para gerenciamento de banco de dados
 
-Para mais detalhes sobre a arquitetura, consulte: [documentation/architecture.md](./documentation/architecture.md)
+Para mais detalhes sobre a arquitetura, consulte: [docs/architecture/architecture.md](./docs/architecture/architecture.md)
 
 ## 5. Instruções de Instalação e Execução
 
@@ -241,8 +233,8 @@ SMTP_HOST=smtp.mailtrap.io
 SMTP_PORT=2525
 SMTP_USER=seu-usuario-mailtrap
 SMTP_PASS=sua-senha-mailtrap
-SMTP_FROM_EMAIL=noreply@redaia.com
-SMTP_FROM_NAME=RedaIA
+SMTP_FROM_EMAIL=noreply@conexaosaber.com
+SMTP_FROM_NAME=ConexãoSaber
 
 # URLs
 FRONTEND_URL=http://localhost:3000
@@ -406,19 +398,21 @@ Para mais detalhes sobre os ajustes, consulte: [validation/validation_report.md]
 ## Estrutura do Repositório
 
 ```
-REDMAX/
+ConexaoSaber/
 ├── app/                  # Frontend Next.js (páginas e rotas)
 ├── components/           # Componentes React
 ├── contexts/             # Context API
+├── lib/                  # Bibliotecas e utilitários
 ├── frontend/
-│   └── web/             # Configurações do frontend (opcional)
+│   └── web/             # Configurações do frontend
 ├── backend/             # Backend Express
 │   ├── src/             # Código-fonte
-│   └── prisma/          # Schema e migrations
-├── documentation/       # Documentação técnica
-│   ├── requirements.md
-│   ├── architecture.md
-│   └── api.md
+│   ├── prisma/          # Schema e migrations
+│   └── python-service/  # Serviço Python de avaliação
+├── docs/                # Documentação técnica
+│   ├── requirements/
+│   ├── architecture/
+│   └── api/
 ├── database/            # Scripts de banco de dados
 │   └── schema.sql
 ├── validation/          # Validação com público-alvo
@@ -431,9 +425,9 @@ REDMAX/
 
 ## Links Úteis
 
-- **Documentação da API:** [documentation/api.md](./documentation/api.md)
-- **Arquitetura do Sistema:** [documentation/architecture.md](./documentation/architecture.md)
-- **Requisitos:** [documentation/requirements.md](./documentation/requirements.md)
+- **Documentação da API:** [docs/api/api_documentation.md](./docs/api/api_documentation.md)
+- **Arquitetura do Sistema:** [docs/architecture/architecture.md](./docs/architecture/architecture.md)
+- **Requisitos:** [docs/requirements/requirements.md](./docs/requirements/requirements.md)
 - **Relatório de Validação:** [validation/validation_report.md](./validation/validation_report.md)
 
 ## Contribuição para o ODS 11

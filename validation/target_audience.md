@@ -1,4 +1,4 @@
-# Definição do Público-Alvo - RedaIA
+# Definição do Público-Alvo - ConexãoSaber
 
 ## Público-Alvo Específico
 
@@ -32,12 +32,11 @@ A escola atende estudantes do 3º ano do Ensino Médio que estão se preparando 
 3. **Acompanhamento de Progresso:** Dificuldade em acompanhar a evolução individual de cada estudante
 4. **Acesso a Tecnologia:** Estudantes têm acesso a dispositivos móveis e computadores, mas falta uma ferramenta específica para treino de redação
 
-**Como o RedaIA Resolve:**
+**Como o ConexãoSaber Resolve:**
 
 - Correção automática por IA que avalia todas as 5 competências do ENEM
 - Feedback detalhado e imediato para cada redação
 - Dashboard com métricas de progresso individual
-- Roadmap personalizado de estudos
 - Acesso gratuito e acessível via web
 
 **Contato Realizado:**

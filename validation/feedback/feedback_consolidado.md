@@ -1,8 +1,8 @@
-# Feedback Consolidado - Validação RedaIA
+# Feedback Consolidado - Validação ConexãoSaber
 
 ## Resumo Executivo
 
-Este documento consolida todo o feedback coletado durante a validação com o público-alvo específico do projeto RedaIA.
+Este documento consolida todo o feedback coletado durante a validação com o público-alvo específico do projeto ConexãoSaber.
 
 ## Feedback por Categoria
 
@@ -59,17 +59,6 @@ Este documento consolida todo o feedback coletado durante a validação com o p�
 - Melhorar visualização de gráficos
 - Adicionar mais métricas comparativas
 - Incluir previsões de nota no ENEM
-
-### 5. Roadmap de Estudos
-
-**Aspectos Positivos:**
-- Sugestões personalizadas são relevantes
-- Indicação de áreas de melhoria é útil
-
-**Sugestões de Melhoria:**
-- Adicionar mais temas de redação
-- Incluir cronograma de estudos
-- Sugerir recursos de aprendizado
 
 ## Feedback Específico por Participante
 

@@ -1,0 +1,8 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/perfil/page": "app/perfil/page.js",
+  "/redacoes/page": "app/redacoes/page.js",
+  "/redacoes/nova/page": "app/redacoes/nova/page.js"
+}
